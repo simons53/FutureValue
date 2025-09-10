@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\models\\futurevaluemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\models\\futurevaluemodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\wwwroot\\images\\money.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\wwwroot\\images\\money.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|c:\\projects\\oop\\futurevalue\\futurevalue\\futurevalue\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3CC190A7-5DDF-4546-AF5B-620671AC8E9D}|FutureValue\\FutureValue.csproj|solutionrelative:futurevalue\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "money.jpg",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\wwwroot\\images\\money.jpg",
+              "RelativeDocumentMoniker": "FutureValue\\wwwroot\\images\\money.jpg",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\wwwroot\\images\\money.jpg",
+              "RelativeToolTip": "FutureValue\\wwwroot\\images\\money.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-09-10T17:33:28.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FutureValue\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FutureValue\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T17:29:58.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FutureValue\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FutureValue\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T17:28:36.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "FutureValue\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "FutureValue\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-10T17:26:32.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FutureValue\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FutureValue\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T17:11:15.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FutureValueModels.cs",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Models\\FutureValueModels.cs",
+              "RelativeDocumentMoniker": "FutureValue\\Models\\FutureValueModels.cs",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Models\\FutureValueModels.cs",
+              "RelativeToolTip": "FutureValue\\Models\\FutureValueModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:08:08.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Program.cs",
+              "RelativeDocumentMoniker": "FutureValue\\Program.cs",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Program.cs",
+              "RelativeToolTip": "FutureValue\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T17:02:54.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FutureValue\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FutureValue\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T16:55:13.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FutureValue\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Projects\\OOP\\FutureValue\\FutureValue\\FutureValue\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FutureValue\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T16:51:45.495Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
